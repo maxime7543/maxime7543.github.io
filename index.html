@@ -155,6 +155,7 @@ section.block{padding-block:3.5rem}
 .vt ul{padding-left:1.1rem;margin:.5rem 0 0;font-size:.95rem}
 .vt .now{background:var(--t2);border-radius:1.25rem;padding:1.1rem 1.25rem}
 .vt .now::before{background:var(--accent)}
+.vt li li::before{content:none}
 .vt .todo{opacity:.75}
 .vt .todo::before{border-style:dashed}
 
@@ -457,7 +458,7 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
       <div class="frow">
         <div class="row"><span class="icon" style="background:var(--t1)"><svg class="ic"><use href="#i-tool"/></svg></span><h4>Avant-vente</h4></div>
         <p class="desc">Comprendre le besoin d'un client industriel et proposer la bonne solution.</p>
-        <div class="chips"><span class="chip empty" style="background:var(--t1)">À compléter</span></div>
+        <div class="chips"><span class="chip" style="background:var(--t1)">Recherche de produits adaptés aux clients</span><span class="chip" style="background:var(--t1)">Projets pour l'entreprise</span></div>
       </div>
     </div>
   </div></section>
@@ -466,8 +467,7 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
     <div class="title-wrap"><span class="icon"><svg class="ic"><use href="#i-award"/></svg></span><h2 class="section-title">Certifications</h2></div>
     <div class="tile cert">
       <span class="icon"><svg class="ic"><use href="#i-award"/></svg></span>
-      <div><h4>Aucune certification pour le moment</h4><p class="empty">Section à compléter : Cisco, Microsoft, PIX… avec la date d'obtention.</p></div>
-      <div class="chips"><span class="chip c1">Cisco</span><span class="chip c4">Microsoft</span><span class="chip c3">PIX</span></div>
+      <div><h4>PIX</h4><p>Certification des compétences numériques</p></div>
     </div>
   </div></section>
 
@@ -478,15 +478,14 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
         <h3 class="sub-title"><svg class="ic"><use href="#i-cap"/></svg>Formation</h3>
         <ul class="vt">
           <li><span class="when">2025 – 2027</span><h4>BTS SIO option SISR</h4><p class="where">CFA ITIS, Évry-Courcouronnes</p></li>
-          <li class="todo"><span class="when">Années à compléter</span><h4>Baccalauréat (série à compléter)</h4><p class="where">Lycée à compléter</p></li>
+          <li><span class="when">2025</span><h4>Baccalauréat général</h4><p class="where">Lycée Jean-Pierre Timbaud, Brétigny-sur-Orge · Mathématiques, physique-chimie, SVT</p></li>
         </ul>
       </div>
       <div>
         <h3 class="sub-title"><svg class="ic"><use href="#i-briefcase"/></svg>Expériences</h3>
         <ul class="vt">
-          <li class="now"><span class="when">Début à compléter – aujourd'hui · <span class="tag">En cours</span></span><h4>Alternant avant-vente en informatique industrielle</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Alternance</p><ul><li>Montage de produits et vérification des composants</li><li>Ajout de licences Windows</li><li>Site de gestion des produits de l'entrepôt pour une agence, intégré à un NAS (accès VPN, gestion des accès, sauvegardes)</li></ul></li>
-          <li class="todo"><span class="when">Dates à compléter</span><h4>Poste à compléter</h4><p class="where">Entreprise à compléter · Contrat</p></li>
-          <li class="todo"><span class="when">Dates à compléter</span><h4>Poste à compléter</h4><p class="where">Entreprise à compléter · Contrat</p></li>
+          <li class="now"><span class="when">Depuis le 7 septembre 2026 · <span class="tag">En cours</span></span><h4>Alternant avant-vente en informatique industrielle</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Alternance</p><ul><li>Recherche de produits adaptés aux besoins des clients</li><li>Montage de produits et vérification des composants</li><li>Ajout de licences Windows</li><li>Site de gestion des produits de l'entrepôt pour une agence, intégré à un NAS (accès VPN, gestion des accès, sauvegardes)</li></ul></li>
+          <li><span class="when">Juin – juillet 2026</span><h4>Stage de 6 semaines</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Stage</p></li>
         </ul>
       </div>
     </div>
@@ -494,7 +493,7 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
 
   <section id="projects" class="block"><div class="container">
     <div class="title-wrap"><span class="icon"><svg class="ic"><use href="#i-folder"/></svg></span><h2 class="section-title">Projets</h2></div>
-    <div class="proj">
+    <div class="proj" style="grid-template-columns:minmax(0,1fr)">
       <div class="tile c5" style="gap:.9rem;padding:2rem">
         <div class="meta"><span class="tag">Projet en entreprise</span><span>En cours</span></div>
         <h4 style="font-size:1.5rem">Site de gestion des produits de l'entrepôt</h4>
@@ -507,10 +506,6 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
         </div>
         <div class="chips"><span class="chip">NAS</span><span class="chip">VPN</span><span class="chip">Sauvegardes</span><span class="chip">Gestion des accès</span></div>
         <svg class="ic wm" aria-hidden="true"><use href="#i-server"/></svg>
-      </div>
-      <div class="grid" style="align-content:start">
-        <div class="tile slim"><span class="icon"><svg class="ic"><use href="#i-folder"/></svg></span><div><h4>Projet à venir</h4><p class="empty">Un projet réseau, système ou web.</p></div></div>
-        <div class="tile slim"><span class="icon"><svg class="ic"><use href="#i-folder"/></svg></span><div><h4>Projet à venir</h4><p class="empty">Un projet réseau, système ou web.</p></div></div>
       </div>
     </div>
   </div></section>
