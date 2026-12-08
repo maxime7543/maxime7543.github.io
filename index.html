@@ -2,13 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio Maxime Lamandé</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout: même plan que l'exemple (nav, hero, À propos, Parcours, Projets, Veille, E5, E6, Contact).
+/* Layout: même plan que l'exemple (nav, hero, À propos, Parcours, Réalisations, Veille, E5, Contact).
    Chaque section a sa propre mise en page : bandeau défilant, schémas, frise verticale, étapes reliées, listes à cocher. */
 :root{
   --bg:#f2f3fa; --surface:#ffffff; --ink:#1a1d3a; --muted:#5e6385;
@@ -307,6 +307,22 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
 .sources{padding-left:1.1rem;font-size:.9rem;color:var(--muted)}
 @media (max-width:34rem){.vpage .steps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.period-card:hover{transform:none}}
+
+/* épreuves et pages projets */
+.e-lead{font:600 1.1rem var(--f-display);margin:-.75rem 0 1.25rem;color:var(--muted)}
+.e-btn{align-self:flex-start;margin-top:auto}
+.e-back{margin-top:2rem}
+.e-note{margin-top:1rem;font-size:.9rem;color:var(--muted)}
+.vpage .flow .node{background:var(--surface)}
+.vpage .c0 .chip{background:var(--t4)}
+@media (max-width:42rem){.g2{grid-template-columns:minmax(0,1fr)}}
+/* fiches TP */
+.fiche p,.fiche .axes{margin-bottom:.7rem}
+.step-title{font:600 1.02rem var(--f-display);margin:1.75rem 0 .6rem}
+.shot{margin:.9rem 0 1.4rem;background:var(--surface);border-radius:1.25rem;padding:.7rem;box-shadow:inset 0 0 0 1px var(--line)}
+.shot img{display:block;max-width:100%;max-height:34rem;width:auto;height:auto;margin-inline:auto;border-radius:.7rem}
+.shot figcaption{font-size:.88rem;color:var(--muted);padding:.6rem .3rem 0}
+.shot figcaption strong{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -355,10 +371,9 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
       <li><a href="#about">À propos</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#parcours">Parcours</a></li>
-      <li><a href="#projects">Projets</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
       <li><a href="#veille">Veille</a></li>
       <li><a href="#e5">E5</a></li>
-      <li><a href="#e6">E6</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a href="https://www.linkedin.com/in/maxime-lamand%C3%A9-afe452/" target="_blank" rel="noopener noreferrer" class="nav-btn">LinkedIn</a></li>
     </ul>
@@ -378,7 +393,7 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
           <a href="https://www.linkedin.com/in/maxime-lamand%C3%A9-afe452/" target="_blank" rel="noopener noreferrer" class="btn btn-line"><svg class="ic"><use href="#i-link"/></svg>LinkedIn</a>
           <a href="#contact" class="btn btn-line"><svg class="ic"><use href="#i-mail"/></svg>Me contacter</a>
           <a href="#e5" class="btn c5"><svg class="ic"><use href="#i-file"/></svg>Accès E5</a>
-          <a href="#e6" class="btn c3"><svg class="ic"><use href="#i-lock"/></svg>Accès E6</a>
+          <a href="#realisations" class="btn c3"><svg class="ic"><use href="#i-folder"/></svg>Mes réalisations</a>
         </div>
       </div>
       <div class="tile hero-id">
@@ -484,28 +499,67 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
       <div>
         <h3 class="sub-title"><svg class="ic"><use href="#i-briefcase"/></svg>Expériences</h3>
         <ul class="vt">
-          <li class="now"><span class="when">Depuis le 7 septembre 2026 · <span class="tag">En cours</span></span><h4>Alternant avant-vente en informatique industrielle</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Alternance</p><ul><li>Recherche de produits adaptés aux besoins des clients</li><li>Montage de produits et vérification des composants</li><li>Ajout de licences Windows</li><li>Site de gestion des produits de l'entrepôt pour une agence, intégré à un NAS (accès VPN, gestion des accès, sauvegardes)</li></ul></li>
+          <li class="now"><span class="when">Depuis le 7 septembre 2026 · <span class="tag">En cours</span></span><h4>Alternant avant-vente en informatique industrielle</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Alternance</p><ul><li>Recherche de produits adaptés aux besoins des clients</li><li>Montage de produits et vérification des composants</li><li>Ajout de licences Windows</li><li>Application de suivi de fabrication, testée sur un NAS (VPN, gestion des accès et sauvegardes à venir)</li></ul></li>
           <li><span class="when">Juin – juillet 2026</span><h4>Stage de 6 semaines</h4><p class="where">ADM21 · Saint-Michel-sur-Orge · Stage</p></li>
         </ul>
       </div>
     </div>
   </div></section>
 
-  <section id="projects" class="block"><div class="container">
-    <div class="title-wrap"><span class="icon"><svg class="ic"><use href="#i-folder"/></svg></span><h2 class="section-title">Projets</h2></div>
-    <div class="proj" style="grid-template-columns:minmax(0,1fr)">
-      <div class="tile c5" style="gap:.9rem;padding:2rem">
-        <div class="meta"><span class="tag">Projet en entreprise</span><span>En cours</span></div>
-        <h4 style="font-size:1.5rem">Site de gestion des produits de l'entrepôt</h4>
-        <p>Un site pour mieux suivre les produits de l'entrepôt et des montages de PC. Il sera intégré à un NAS pour que l'agence y accède sans problème, avec des droits bien définis et des sauvegardes.</p>
-        <div class="flow" aria-label="Schéma du projet">
-          <span class="node"><svg class="ic"><use href="#i-code"/></svg>Site web</span><span class="arrow">→</span>
-          <span class="node"><svg class="ic"><use href="#i-server"/></svg>NAS</span><span class="arrow">→</span>
-          <span class="node"><svg class="ic"><use href="#i-lock"/></svg>VPN</span><span class="arrow">→</span>
-          <span class="node"><svg class="ic"><use href="#i-pin"/></svg>Agence</span>
-        </div>
-        <div class="chips"><span class="chip">NAS</span><span class="chip">VPN</span><span class="chip">Sauvegardes</span><span class="chip">Gestion des accès</span></div>
-        <svg class="ic wm" aria-hidden="true"><use href="#i-server"/></svg>
+  <section id="realisations" class="block"><div class="container">
+    <div class="title-wrap"><span class="icon"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg></span><h2 class="section-title">Réalisations</h2></div>
+
+    <h3 class="sub-title"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg>Professionnel <small>En alternance chez ADM21</small></h3>
+    <div class="grid g2">
+      <div class="tile c3">
+        <div class="meta"><span class="tag">Projet</span><span>En cours</span></div>
+        <h4>Application de suivi de fabrication</h4>
+        <p>Remplace un fichier Excel partagé. Testée sur XAMPP, puis mise en service sur le NAS pour les tests.</p>
+        <a class="btn btn-solid e-btn" href="#projet-adm21"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Voir la réalisation</a>
+      </div>
+      <div class="tile c5">
+        <div class="meta"><span class="tag">Matériel</span></div>
+        <h4>Préparation et mise en service d'un Panel PC</h4>
+        <p>Ajout d'un SSD, installation et configuration de Windows (langue, mises à jour, licence), test des composants.</p>
+      </div>
+      <div class="tile c2">
+        <div class="meta"><span class="tag">Matériel</span></div>
+        <h4>Montage de PC</h4>
+        <p>Montage de produits, vérification des composants et ajout de licences Windows.</p>
+      </div>
+      <div class="tile c4">
+        <div class="meta"><span class="tag">Avant-vente</span></div>
+        <h4>Recherche de produits</h4>
+        <p>Recherche de produits adaptés aux besoins des clients.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-title"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg>En cours <small>En classe : projet Medilog Services</small></h3>
+    <p class="table-note">Infrastructure d'une société avec des machines virtuelles. Réalisée d'abord sur VirtualBox, reprise maintenant sur Proxmox.</p>
+    <div class="grid g2">
+      <div class="tile c1">
+        <div class="meta"><span class="tag">TP1</span></div>
+        <h4>Environnement virtuel</h4>
+        <p>Machines virtuelles Windows Server et Debian, snapshot, adresses IP fixes, tests de connexion.</p>
+        <a class="btn btn-solid e-btn" href="#tp1"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Voir la fiche</a>
+      </div>
+      <div class="tile c4">
+        <div class="meta"><span class="tag">TP2</span></div>
+        <h4>Active Directory, DNS et DHCP</h4>
+        <p>Domaine, unités d'organisation, utilisateurs, groupes et poste client.</p>
+        <a class="btn btn-solid e-btn" href="#tp2"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Voir la fiche</a>
+      </div>
+      <div class="tile c3">
+        <div class="meta"><span class="tag">TP3</span></div>
+        <h4>GPO et PowerShell</h4>
+        <p>Stratégies de groupe, création de comptes par script et vérification.</p>
+        <a class="btn btn-solid e-btn" href="#tp3"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Voir la fiche</a>
+      </div>
+      <div class="tile c5">
+        <div class="meta"><span class="tag">TP4</span></div>
+        <h4>Serveur de fichiers</h4>
+        <p>Partages SMB et NFS, droits par unité d’organisation Active Directory.</p>
+        <a class="btn btn-solid e-btn" href="#tp4"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Voir la fiche</a>
       </div>
     </div>
   </div></section>
@@ -541,28 +595,11 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
   </div></section>
 
   <section id="e5" class="block"><div class="container">
-    <div class="title-wrap"><span class="icon"><svg class="ic"><use href="#i-file"/></svg></span><h2 class="section-title">E5</h2></div>
-    <div class="tile c4 epreuve">
-      <div style="display:flex;flex-direction:column;gap:.6rem">
-        <span class="progress">Section à compléter · 0 pièce sur 4</span>
-        <h4>Production et fourniture de services informatiques</h4>
-        <p>Le projet de site, NAS, VPN et sauvegardes pourra être présenté ici.</p>
-      </div>
-      <ul class="check"><li><label><input type="checkbox" id="e5c0"><i class="box"></i><span>Contexte et besoin de l'agence</span></label></li><li><label><input type="checkbox" id="e5c1"><i class="box"></i><span>Schéma de l'architecture réseau</span></label></li><li><label><input type="checkbox" id="e5c2"><i class="box"></i><span>Étapes de mise en place avec captures</span></label></li><li><label><input type="checkbox" id="e5c3"><i class="box"></i><span>Tests et bilan</span></label></li></ul>
+    <div class="title-wrap"><span class="icon"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></span><h2 class="section-title">E5</h2></div>
+    <div class="tile c4">
+      <h4 style="font-size:1.4rem">Support et mise à disposition de services informatiques</h4>
+      <p>Tableau de synthèse à venir.</p>
       <svg class="ic wm" aria-hidden="true"><use href="#i-file"/></svg>
-    </div>
-  </div></section>
-
-  <section id="e6" class="block"><div class="container">
-    <div class="title-wrap"><span class="icon"><svg class="ic"><use href="#i-lock"/></svg></span><h2 class="section-title">E6</h2></div>
-    <div class="tile c3 epreuve">
-      <div style="display:flex;flex-direction:column;gap:.6rem">
-        <span class="progress">Section à compléter · 0 pièce sur 4</span>
-        <h4>Cybersécurité des services informatiques</h4>
-        <p>Les accès VPN, la gestion des droits et la politique de sauvegarde pourront y être détaillés.</p>
-      </div>
-      <ul class="check"><li><label><input type="checkbox" id="e6c0"><i class="box"></i><span>Risques identifiés pour l'agence</span></label></li><li><label><input type="checkbox" id="e6c1"><i class="box"></i><span>Configuration du VPN et des droits</span></label></li><li><label><input type="checkbox" id="e6c2"><i class="box"></i><span>Plan de sauvegarde</span></label></li><li><label><input type="checkbox" id="e6c3"><i class="box"></i><span>Test de restauration</span></label></li></ul>
-      <svg class="ic wm" aria-hidden="true"><use href="#i-lock"/></svg>
     </div>
   </div></section>
 
@@ -828,6 +865,169 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
   </div>
 </main>
 
+<main id="projet-adm21" hidden>
+  <div class="container vpage">
+    <a class="btn" href="#realisations">← Retour aux réalisations</a>
+    <div class="title-wrap"><span class="icon"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg></span><h2 class="section-title">Application de suivi de fabrication</h2></div>
+    <div class="meta"><span class="tag">Projet en entreprise · ADM21</span><span>En cours</span></div>
+
+    <h3 class="v-h"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Contexte</h3>
+    <div class="tile c0"><p>Une application pour suivre les produits de l'entrepôt et les montages de PC, à la place d'un fichier Excel partagé. Projet commencé vers mi-octobre 2026.</p></div>
+
+    <h3 class="v-h"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Réalisé</h3>
+    <div class="tile c3">
+      <ul class="axes">
+        <li>Tests sur XAMPP</li>
+        <li>Mise en service sur le NAS pour les tests</li>
+      </ul>
+    </div>
+
+    <h3 class="v-h"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Reste à faire</h3>
+    <div class="tile c5">
+      <ul class="axes">
+        <li>Accès de l'agence par VPN</li>
+        <li>Gestion des accès</li>
+        <li>Sauvegardes automatiques</li>
+      </ul>
+    </div>
+
+    <h3 class="v-h"><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg>Architecture visée</h3>
+    <div class="tile c3">
+      <div class="flow" aria-label="Architecture visée">
+        <span class="node"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Application</span><span class="arrow">→</span>
+        <span class="node"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg>NAS</span><span class="arrow">→</span>
+        <span class="node"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>VPN</span><span class="arrow">→</span>
+        <span class="node"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Agence</span>
+      </div>
+    </div>
+    <a class="btn btn-solid e-back" href="#realisations">← Retour aux réalisations</a>
+  </div>
+</main>
+
+<main id="projet-medilog" hidden>
+  <div class="container vpage">
+    <a class="btn" href="#realisations">← Retour aux réalisations</a>
+    <div class="title-wrap"><span class="icon"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><h2 class="section-title">Medilog Services</h2></div>
+    <div class="meta"><span class="tag">En classe</span><span>En cours</span></div>
+    <p class="v-lead" style="margin-top:1rem">Mise en place de l'infrastructure informatique d'une société avec des machines virtuelles. Les fiches ci-dessous décrivent la version réalisée sur VirtualBox. Cliquez sur une capture pour l’agrandir. Je reprends maintenant le projet depuis le début sur Proxmox.</p>
+    <div class="chips jump"><a class="chip" href="#tp1">TP1</a><a class="chip" href="#tp2">TP2</a><a class="chip" href="#tp3">TP3</a><a class="chip" href="#tp4">TP4</a></div>
+    <article id="tp1" class="period fiche">
+      <h3 class="period-title">TP1 : environnement virtuel</h3>
+      <h4 class="group">Contexte et objectif</h4>
+      <p>Medilog Services demande la mise en place d’une infrastructure de test : un serveur Windows qui deviendra le contrôleur de domaine (SRV-DC01) et un serveur Linux Debian destiné aux partages de fichiers (SRV-FS01). Ce TP prépare l’environnement : création des deux machines virtuelles, installation des systèmes, sauvegarde d’un état propre (snapshot) et test de la connectivité.</p>
+      <p>Les TP suivants (Active Directory, GPO, partages) s’appuient directement sur cet environnement.</p>
+      <h4 class="group">Environnement</h4>
+      <div class="tile c0"><dl class="kv"><div><dt>Hyperviseur</dt><dd>Oracle VirtualBox (Option A du TP, sur portable personnel)</dd></div><div><dt>Réseau des VM</dt><dd>Réseau interne VirtualBox nommé « medilog » (192.168.30.0/24)</dd></div><div><dt>SRV-DC01</dt><dd>Windows Server, 4 Go de RAM, 2 processeurs, disque de 60 Go, IP fixe 192.168.30.10</dd></div><div><dt>SRV-FS01</dt><dd>Debian 13 (le TP indiquait Debian 12), 2 Go de RAM, disque de 40 Go, IP fixe 192.168.30.20</dd></div><div><dt>Carte supplémentaire de SRV-FS01</dt><dd>enp0s8 en NAT (accès internet), adressage automatique</dd></div></dl></div>
+      <h4 class="group">Déroulé des étapes</h4>
+      <h5 class="step-title">Étape 1 – Installation de VirtualBox</h5>
+      <p>VirtualBox a été installé sur le poste hôte. La fenêtre du gestionnaire s’ouvre correctement et permet de créer les machines virtuelles.</p>
+      <figure class="shot"><a href="images/tp/tp1-01.png" target="_blank" rel="noopener"><img src="images/tp/tp1-01.png" alt="Fenêtre principale de VirtualBox" loading="lazy"></a><figcaption><strong>Capture 1 – Fenêtre principale de VirtualBox</strong> Le gestionnaire de machines est opérationnel.</figcaption></figure>
+      <h5 class="step-title">Étape 2 – Création de SRV-DC01</h5>
+      <p>La machine SRV-DC01 est créée avec 4 048 Mo de RAM, 2 processeurs, un disque virtuel de 60 Gio et une carte réseau Intel PRO/1000 MT reliée au réseau interne « medilog ». L’ISO d’installation de Windows est montée dans le lecteur optique.</p>
+      <figure class="shot"><a href="images/tp/tp1-02.png" target="_blank" rel="noopener"><img src="images/tp/tp1-02.png" alt="Résumé de configuration de SRV-DC01" loading="lazy"></a><figcaption><strong>Capture 2 – Résumé de configuration de SRV-DC01</strong> RAM 4 Go, 2 CPU, disque 60 Gio, réseau interne « medilog ».</figcaption></figure>
+      <h5 class="step-title">Étape 3 – Création de SRV-FS01</h5>
+      <p>La machine SRV-FS01 est créée de la même façon : 2 048 Mo de RAM, un disque de 40 Gio, la carte réseau sur le réseau interne « medilog » et l’ISO Debian netinst montée.</p>
+      <figure class="shot"><a href="images/tp/tp1-03.png" target="_blank" rel="noopener"><img src="images/tp/tp1-03.png" alt="Résumé de configuration de SRV-FS01" loading="lazy"></a><figcaption><strong>Capture 3 – Résumé de configuration de SRV-FS01</strong> RAM 2 Go, disque 40 Gio, réseau interne « medilog ». Les deux VM apparaissent dans la liste de gauche.</figcaption></figure>
+      <h5 class="step-title">Étape 4 – Installation de Windows Server sur SRV-DC01</h5>
+      <p>Windows Server a été installé en mode « Expérience de bureau », avec un mot de passe administrateur conforme à la politique du TP. La session s’ouvre et le bureau s’affiche.</p>
+      <figure class="shot"><a href="images/tp/tp1-04.jpg" target="_blank" rel="noopener"><img src="images/tp/tp1-04.jpg" alt="Bureau de SRV-DC01 connecté" loading="lazy"></a><figcaption><strong>Capture 4 – Bureau de SRV-DC01 connecté</strong> Installation terminée, session administrateur ouverte.</figcaption></figure>
+      <h5 class="step-title">Étape 5 – Snapshot « base-propre-avant-AD »</h5>
+      <p>Avant d’installer Active Directory, un instantané nommé « base-propre-avant-AD » a été pris sur SRV-DC01 (menu Machine, Prendre un instantané).</p>
+      <figure class="shot"><a href="images/tp/tp1-05.png" target="_blank" rel="noopener"><img src="images/tp/tp1-05.png" alt="Liste des instantanés de SRV-DC01" loading="lazy"></a><figcaption><strong>Capture 5 – Liste des instantanés de SRV-DC01</strong> L’instantané « base-propre-avant-AD » est visible ; l’état actuel en dépend.</figcaption></figure>
+      <p>Pourquoi avant l’installation d’Active Directory ?</p>
+      <p>La promotion en contrôleur de domaine modifie en profondeur le serveur (rôle AD DS, DNS, nom de domaine, comptes). Elle est difficile à annuler proprement. Avec le snapshot, il suffit de restaurer l’état « base-propre-avant-AD » pour retrouver un Windows sain en quelques secondes, sans réinstaller le système, si le TP suivant échoue.</p>
+      <h5 class="step-title">Étape 6 – Installation de Debian sur SRV-FS01</h5>
+      <p>Debian a été installée en mode serveur, sans environnement de bureau, avec le serveur SSH et les utilitaires usuels. Après l’installation, la connexion en root fonctionne et l’invite s’affiche.</p>
+      <figure class="shot"><a href="images/tp/tp1-06.png" target="_blank" rel="noopener"><img src="images/tp/tp1-06.png" alt="Invite de connexion Debian et commande ip a" loading="lazy"></a><figcaption><strong>Capture 6 – Invite de connexion Debian et commande ip a</strong> Connexion réussie sur SRV-FS01. enp0s3 est en 192.168.30.20/24 (état UP).</figcaption></figure>
+      <h5 class="step-title">Étape 7 – Configuration IP et test de connectivité</h5>
+      <p>Les adresses IP sont fixes : 192.168.30.10 pour SRV-DC01 (DNS 127.0.0.1) et 192.168.30.20 pour SRV-FS01, configurée dans /etc/network/interfaces. La deuxième carte de SRV-FS01 (enp0s8, en NAT) donne l’accès internet ; elle n’a volontairement pas de passerelle sur la carte du réseau interne, pour éviter deux routes par défaut.</p>
+      <p>Test depuis SRV-DC01 vers SRV-FS01 : 4 réponses sur 4, aucune perte.</p>
+      <figure class="shot"><a href="images/tp/tp1-07.png" target="_blank" rel="noopener"><img src="images/tp/tp1-07.png" alt="Ping de SRV-DC01 vers SRV-FS01" loading="lazy"></a><figcaption><strong>Capture 7 – Ping de SRV-DC01 vers SRV-FS01</strong> 4 paquets envoyés, 4 reçus, 0 % de perte (TTL 64, système Linux).</figcaption></figure>
+      <p>Test depuis SRV-FS01 vers SRV-DC01 : 4 réponses sur 4, aucune perte.</p>
+      <figure class="shot"><a href="images/tp/tp1-08.png" target="_blank" rel="noopener"><img src="images/tp/tp1-08.png" alt="Ping de SRV-FS01 vers SRV-DC01" loading="lazy"></a><figcaption><strong>Capture 8 – Ping de SRV-FS01 vers SRV-DC01</strong> 4 paquets envoyés, 4 reçus, 0 % de perte (TTL 128, système Windows).</figcaption></figure>
+    </article>
+    <article id="tp2" class="period fiche">
+      <h3 class="period-title">TP2 : Active Directory, DNS et DHCP</h3>
+      <h4 class="group">Contexte et objectif</h4>
+      <p>À partir des deux serveurs installés au TP1, il faut construire un domaine Active Directory complet pour Medilog Services : un contrôleur de domaine avec DNS et DHCP, une organisation en unités d’organisation (OU) par service, des utilisateurs et groupes, et un poste client joint au domaine.</p>
+      <h4 class="group">Environnement</h4>
+      <div class="tile c0"><dl class="kv"><div><dt>SRV-DC01</dt><dd>Windows Server, IP fixe 192.168.30.10, nom d’hôte WIN-2QTROCV7UQN, rôles AD DS, DNS, DHCP</dd></div><div><dt>PC-CLIENT</dt><dd>Windows 11 Pro, réseau interne « medilog », adresse reçue par DHCP : 192.168.30.100</dd></div><div><dt>Domaine</dt><dd>medilog.local (NetBIOS : MEDILOG)</dd></div><div><dt>Étendue DHCP</dt><dd>Etendue-Medilog : 192.168.30.100 à 192.168.30.200, DNS 192.168.30.10</dd></div></dl></div>
+      <h4 class="group">Déroulé des étapes</h4>
+      <h5 class="step-title">Étape 1 – Promotion de SRV-DC01 en contrôleur de domaine</h5>
+      <p>Le rôle « Services de domaine Active Directory » est installé avec Install-WindowsFeature, puis le serveur est promu en nouvelle forêt « medilog.local » avec Install-ADDSForest (DNS installé automatiquement, mot de passe DSRM défini). Avant la promotion, la deuxième carte réseau (NAT) du serveur a été désactivée pour que seule l’adresse 192.168.30.10 soit enregistrée dans le DNS. Après le redémarrage, l’écran de connexion propose le compte MEDILOG\Administrateur.</p>
+      <figure class="shot"><a href="images/tp/tp2-01.jpg" target="_blank" rel="noopener"><img src="images/tp/tp2-01.jpg" alt="Écran de connexion MEDILOG\Administrateur" loading="lazy"></a><figcaption><strong>Capture 1 – Écran de connexion MEDILOG\Administrateur</strong> Le serveur est devenu contrôleur du domaine MEDILOG.</figcaption></figure>
+      <h5 class="step-title">Étape 2 – Vérification du DNS</h5>
+      <p>Dans le gestionnaire DNS, la zone de recherche directe « medilog.local » a été créée automatiquement. Elle contient l’enregistrement A du serveur (win-2qtrocv7uqn, 192.168.30.10) et les dossiers de service Active Directory (_msdcs, _sites, _tcp, _udp). La commande nslookup medilog.local répond avec l’adresse 192.168.30.10.</p>
+      <figure class="shot"><a href="images/tp/tp2-02.png" target="_blank" rel="noopener"><img src="images/tp/tp2-02.png" alt="Console DNS avec la zone medilog.local" loading="lazy"></a><figcaption><strong>Capture 2 – Console DNS avec la zone medilog.local</strong> Zone directe présente, enregistrements A vers 192.168.30.10.</figcaption></figure>
+      <h5 class="step-title">Étape 3 – Installation du DHCP et création de l’étendue</h5>
+      <p>Le rôle DHCP est installé, puis l’étendue « Etendue-Medilog » est créée : plage 192.168.30.100 à 192.168.30.200, masque 255.255.255.0, routeur 192.168.30.1, domaine medilog.local et DNS 192.168.30.10. Le serveur DHCP est autorisé dans l’annuaire avec Add-DhcpServerInDC, puis l’étendue est activée.</p>
+      <figure class="shot"><a href="images/tp/tp2-03.png" target="_blank" rel="noopener"><img src="images/tp/tp2-03.png" alt="Console DHCP : étendue Etendue-Medilog" loading="lazy"></a><figcaption><strong>Capture 3 – Console DHCP : étendue Etendue-Medilog</strong> Serveur autorisé (icône verte sur IPv4) et étendue 192.168.30.0 créée.</figcaption></figure>
+      <h5 class="step-title">Étape 4 – Création des unités d’organisation</h5>
+      <p>Quatre OU sont créées avec New-ADOrganizationalUnit : OU_Commercial, OU_Technique, OU_Admin et OU_Informatique.</p>
+      <figure class="shot"><a href="images/tp/tp2-04.png" target="_blank" rel="noopener"><img src="images/tp/tp2-04.png" alt="Les 4 OU dans Utilisateurs et ordinateurs Active Directory" loading="lazy"></a><figcaption><strong>Capture 4 – Les 4 OU dans Utilisateurs et ordinateurs Active Directory</strong> OU_Admin, OU_Commercial, OU_Informatique et OU_Technique sont visibles sous medilog.local.</figcaption></figure>
+      <h5 class="step-title">Étape 5 – Création des utilisateurs</h5>
+      <p>Sept utilisateurs sont créés avec New-ADUser, chacun dans l’OU de son service : c.martin, c.dupont et c.leroy (OU_Commercial), t.bernard et t.simon (OU_Technique), a.leclercq (OU_Admin), i.moreau (OU_Informatique). L’option -ChangePasswordAtLogon $false évite l’erreur Kerberos liée au chiffrement RC4 au changement de mot de passe.</p>
+      <figure class="shot"><a href="images/tp/tp2-05.png" target="_blank" rel="noopener"><img src="images/tp/tp2-05.png" alt="Utilisateurs de OU_Commercial" loading="lazy"></a><figcaption><strong>Capture 4b – Utilisateurs de OU_Commercial</strong> Camille Martin, Claire Dupont et Christophe Leroy, tous activés (Enabled True).</figcaption></figure>
+      <h5 class="step-title">Étape 6 – Groupes de sécurité</h5>
+      <p>Un groupe global est créé dans chaque OU (GRP_Commercial, GRP_Technique, GRP_Admin, GRP_Informatique) avec New-ADGroup, puis les utilisateurs correspondants y sont ajoutés avec Add-ADGroupMember. Ces groupes serviront à gérer les droits des partages de fichiers.</p>
+      <figure class="shot"><a href="images/tp/tp2-06.png" target="_blank" rel="noopener"><img src="images/tp/tp2-06.png" alt="Membres de GRP_Commercial" loading="lazy"></a><figcaption><strong>Capture 4c – Membres de GRP_Commercial</strong> Get-ADGroupMember liste les trois utilisateurs du service commercial.</figcaption></figure>
+      <h5 class="step-title">Étape 7 – Préparation de PC-CLIENT</h5>
+      <p>PC-CLIENT est une machine Windows 11 Pro sur le réseau interne « medilog », avec un compte local initial admin-local. Elle reçoit sa configuration du serveur DHCP : adresse 192.168.30.100, serveur DHCP 192.168.30.10 et surtout serveur DNS 192.168.30.10, indispensable pour trouver le domaine.</p>
+      <figure class="shot"><a href="images/tp/tp2-07.png" target="_blank" rel="noopener"><img src="images/tp/tp2-07.png" alt="ipconfig /all sur PC-CLIENT" loading="lazy"></a><figcaption><strong>Capture 5 – ipconfig /all sur PC-CLIENT</strong> Adresse 192.168.30.100 obtenue en DHCP, serveur DNS = 192.168.30.10, suffixe medilog.local.</figcaption></figure>
+      <h5 class="step-title">Étape 8 – Jonction au domaine</h5>
+      <p>Le PC est renommé PC-CLIENT puis joint au domaine medilog.local depuis la fenêtre « Modification du nom ou du domaine de l’ordinateur ». Les identifiants d’administrateur ont été saisis au format administrateur@medilog.local. Le message « Bienvenue dans le domaine medilog.local » confirme la jonction, puis le poste redémarre.</p>
+      <figure class="shot"><a href="images/tp/tp2-08.jpg" target="_blank" rel="noopener"><img src="images/tp/tp2-08.jpg" alt="Message « Bienvenue dans le domaine medilog.local »" loading="lazy"></a><figcaption><strong>Capture 6 – Message « Bienvenue dans le domaine medilog.local »</strong> PC-CLIENT est devenu membre du domaine.</figcaption></figure>
+      <h5 class="step-title">Étape 9 – Test d’intégration</h5>
+      <p>Après le redémarrage, ouverture de session avec un compte du domaine (c.martin) via « Autre utilisateur ». La commande whoami renvoie medilog\c.martin. Sur le serveur, PC-CLIENT apparaît dans le conteneur Computers de l’annuaire.</p>
+      <figure class="shot"><a href="images/tp/tp2-09.png" target="_blank" rel="noopener"><img src="images/tp/tp2-09.png" alt="whoami sur PC-CLIENT" loading="lazy"></a><figcaption><strong>Capture 7 – whoami sur PC-CLIENT</strong> Session ouverte avec le compte de domaine medilog\c.martin.</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp2-10.png" target="_blank" rel="noopener"><img src="images/tp/tp2-10.png" alt="PC-CLIENT dans le conteneur Computers" loading="lazy"></a><figcaption><strong>Capture 8 – PC-CLIENT dans le conteneur Computers</strong> L’ordinateur est enregistré dans l’Active Directory.</figcaption></figure>
+    </article>
+    <article id="tp3" class="period fiche">
+      <h3 class="period-title">TP3 : GPO et administration</h3>
+      <h4 class="group">Contexte et objectif</h4>
+      <p>Le domaine medilog.local est en place depuis le TP2 (4 OU, utilisateurs et groupes). Ce TP applique des stratégies de groupe (GPO) de sécurité au service commercial et à l’ensemble du domaine, puis automatise la création de nouveaux comptes avec un script PowerShell.</p>
+      <h4 class="group">Environnement</h4>
+      <div class="tile c0"><dl class="kv"><div><dt>Domaine</dt><dd>medilog.local (portable personnel, réseau interne VirtualBox « medilog »)</dd></div><div><dt>SRV-DC01</dt><dd>Contrôleur de domaine, 192.168.30.10, console de gestion des stratégies de groupe (gpmc.msc)</dd></div><div><dt>PC-CLIENT</dt><dd>Windows 11 Pro joint au domaine, 192.168.30.100, session c.martin (OU_Commercial)</dd></div><div><dt>GPO créées</dt><dd>GPO_Commercial_Securite, GPO_Domaine_SecuriteMacros, GPO_Restriction_Commercial</dd></div></dl></div>
+      <h4 class="group">Déroulé des étapes</h4>
+      <h5 class="step-title">Étape 1 – GPO de sécurité sur OU_Commercial</h5>
+      <p>Dans la console de gestion des stratégies de groupe, la GPO GPO_Commercial_Securite est créée sous « Objets de stratégie de groupe » puis liée à OU_Commercial. Dans l’éditeur, deux types de réglages sont configurés :</p>
+      <ul class="axes"><li>Configuration ordinateur, stratégie de mot de passe : longueur minimale de 12 caractères, complexité activée, historique de 5 mots de passe.</li><li>Configuration utilisateur, Panneau de configuration, Personnalisation : écran de veille activé, protégé par mot de passe, avec un délai de 300 secondes (5 minutes). Le TP parle de « verrouillage de l’écran » : dans Windows, il s’obtient avec ces trois réglages.</li></ul>
+      <figure class="shot"><a href="images/tp/tp3-01.png" target="_blank" rel="noopener"><img src="images/tp/tp3-01.png" alt="GPO ouverte avec les paramètres de mot de passe" loading="lazy"></a><figcaption><strong>Capture 1 – GPO ouverte avec les paramètres de mot de passe</strong> Longueur minimale 12 caractères, complexité Activé, 5 mots de passe mémorisés.</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp3-02.png" target="_blank" rel="noopener"><img src="images/tp/tp3-02.png" alt="Délai de l’écran de veille" loading="lazy"></a><figcaption><strong>Capture 1b – Délai de l’écran de veille</strong> Réglage activé avec 300 secondes d’attente.</figcaption></figure>
+      <h5 class="step-title">Étape 2 – GPO de désactivation des macros Office</h5>
+      <p>La GPO GPO_Domaine_SecuriteMacros est créée directement sur le domaine (clic droit sur medilog.local, « Créer un objet GPO dans ce domaine, et le lier ici »). Elle s’applique donc à tous les utilisateurs.</p>
+      <figure class="shot"><a href="images/tp/tp3-03.png" target="_blank" rel="noopener"><img src="images/tp/tp3-03.png" alt="GPO liée au domaine visible dans GPMC" loading="lazy"></a><figcaption><strong>Capture 2 – GPO liée au domaine visible dans GPMC</strong> GPO_Domaine_SecuriteMacros apparaît sous medilog.local, à côté de Default Domain Policy.</figcaption></figure>
+      <p>Les modèles d’administration Microsoft Office ne sont pas installés sur le serveur : l’éditeur ne propose pas de dossier Microsoft Office (Bureau, Composants Windows, Panneau de configuration, Réseau, Système seulement). Comme le prévoit le TP, la GPO est créée et liée, et la procédure théorique est documentée ci-dessous.</p>
+      <figure class="shot"><a href="images/tp/tp3-04.png" target="_blank" rel="noopener"><img src="images/tp/tp3-04.png" alt="Modèles d’administration sans dossier Office" loading="lazy"></a><figcaption><strong>Capture 2b – Modèles d’administration sans dossier Office</strong> Preuve de l’absence des modèles Office dans l’éditeur de la GPO.</figcaption></figure>
+      <p>Procédure théorique pour désactiver les macros :</p>
+      <ul class="axes"><li>Télécharger les modèles d’administration Office (fichiers ADMX et ADML) sur le site de Microsoft.</li><li>Les copier dans le magasin central du domaine : C:\Windows\SYSVOL\domain\Policies\PolicyDefinitions sur le contrôleur de domaine.</li><li>Rouvrir la GPO : un dossier Microsoft Office apparaît sous Configuration utilisateur, Modèles d’administration.</li><li>Aller dans Microsoft Excel (ou Word), Options Excel, Centre de gestion de la confidentialité, Paramètres du Centre de gestion de la confidentialité, Paramètres des macros.</li><li>Activer « Paramètres des macros VBA » et choisir « Désactiver les macros VBA sans notification ».</li><li>La GPO étant liée au domaine, le réglage s’applique à tous les utilisateurs au prochain gpupdate.</li></ul>
+      <h5 class="step-title">Étape 3 – Script PowerShell de création en masse</h5>
+      <p>Le script du TP crée trois utilisateurs (m.leblanc, p.renard, j.moreau) dans OU_Commercial avec New-ADUser, puis affiche un message vert par compte et un message de fin en cyan. Le copier-coller n’étant pas disponible dans la machine virtuelle (Additions invité non installées), le script a été saisi à la main, sans la boucle foreach et sans accents dans les messages : une commande New-ADUser par utilisateur, avec les mêmes paramètres, suivie du message correspondant. Le résultat est identique.</p>
+      <figure class="shot"><a href="images/tp/tp3-05.png" target="_blank" rel="noopener"><img src="images/tp/tp3-05.png" alt="Sortie PowerShell avec les messages en vert" loading="lazy"></a><figcaption><strong>Capture 3 – Sortie PowerShell avec les messages en vert</strong> Trois New-ADUser sans erreur, trois messages « Cree » en vert et le message de fin « Termine – 3 utilisateurs crees » en cyan.</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp3-06.png" target="_blank" rel="noopener"><img src="images/tp/tp3-06.png" alt="OU_Commercial avec les nouveaux utilisateurs" loading="lazy"></a><figcaption><strong>Capture 3b – OU_Commercial avec les nouveaux utilisateurs</strong> Camille Martin, Claire Dupont, Christophe Leroy et les trois nouveaux : Marie Leblanc, Paul Renard, Julie Moreau (plus le groupe GRP_Commercial).</figcaption></figure>
+      <h5 class="step-title">Étape 4 – GPO de restriction sur OU_Commercial</h5>
+      <p>La GPO GPO_Restriction_Commercial est créée puis liée à OU_Commercial. Deux réglages sont activés :</p>
+      <ul class="axes"><li>Configuration utilisateur, Panneau de configuration : « Interdire l’accès au Panneau de configuration et à l’application Paramètres du PC ».</li><li>Configuration ordinateur, Composants Windows, Windows Installer : « Désactiver Windows Installer ». Le TP demande la valeur « pour les utilisateurs non-admin » ; cette formulation n’existe pas en français. Les choix proposés sont Toujours, Uniquement pour les applications non gérées et Jamais. La valeur « Uniquement pour les applications non gérées » a été retenue : les utilisateurs ne peuvent plus installer de logiciels eux-mêmes, mais les logiciels déployés par l’administrateur restent autorisés.</li></ul>
+      <figure class="shot"><a href="images/tp/tp3-07.png" target="_blank" rel="noopener"><img src="images/tp/tp3-07.png" alt="OU_Commercial avec ses deux GPO liées" loading="lazy"></a><figcaption><strong>Capture 4a – OU_Commercial avec ses deux GPO liées</strong> Liens activés pour GPO_Commercial_Securite (ordre 1) et GPO_Restriction_Commercial (ordre 2).</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp3-08.png" target="_blank" rel="noopener"><img src="images/tp/tp3-08.png" alt="Réglage Windows Installer" loading="lazy"></a><figcaption><strong>Capture 4b – Réglage Windows Installer</strong> « Désactiver Windows Installer » activé, valeur « Uniquement pour les applications non gérées ».</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp3-09.png" target="_blank" rel="noopener"><img src="images/tp/tp3-09.png" alt="Réglage Panneau de configuration" loading="lazy"></a><figcaption><strong>Capture 4c – Réglage Panneau de configuration</strong> « Interdire l’accès au Panneau de configuration » affiché Activé.</figcaption></figure>
+      <figure class="shot"><a href="images/tp/tp3-10.jpg" target="_blank" rel="noopener"><img src="images/tp/tp3-10.jpg" alt="Message de blocage du Panneau de configuration" loading="lazy"></a><figcaption><strong>Capture 4e – Message de blocage du Panneau de configuration</strong> La fenêtre « Restrictions » indique que l’opération a été annulée en raison de restrictions sur cet ordinateur.</figcaption></figure>
+      <h5 class="step-title">Étape 5 – Vérification avec gpresult</h5>
+      <p>Sur PC-CLIENT, connecté en c.martin, la commande gpresult /r est lancée dans PowerShell. La section « Paramètres utilisateurs » montre que l’utilisateur Camille Martin est dans OU_Commercial et que deux GPO sont appliquées : GPO_Commercial_Securite et GPO_Restriction_Commercial.</p>
+      <figure class="shot"><a href="images/tp/tp3-11.png" target="_blank" rel="noopener"><img src="images/tp/tp3-11.png" alt="Résultat de gpresult /r avec la GPO visible" loading="lazy"></a><figcaption><strong>Capture 5 – Résultat de gpresult /r avec la GPO visible</strong> GPO_Commercial_Securite et GPO_Restriction_Commercial dans « Objets Stratégie de groupe appliqués ».</figcaption></figure>
+      <p>GPO_Domaine_SecuriteMacros n’apparaît pas dans cette liste : elle ne contient aucun réglage, car les modèles Office ne sont pas installés. Windows n’applique et n’affiche que les GPO qui ont des paramètres.</p>
+    </article>
+    <article id="tp4" class="period">
+      <h3 class="period-title">TP4 : serveur de fichiers</h3>
+      <div class="tile c0">
+        <p><strong>Objectif :</strong> partager des fichiers avec SMB et NFS, avec des droits liés aux unités d’organisation Active Directory.</p>
+        <p class="desc">TP réalisé. La fiche détaillée reste à ajouter.</p>
+      </div>
+    </article>
+    <a class="btn btn-solid e-back" href="#realisations">← Retour aux réalisations</a>
+  </div>
+</main>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <button class="to-top" id="toTop" type="button" aria-label="Remonter en haut"><svg class="ic"><use href="#i-up"/></svg></button>
 <footer>© 2026 Maxime Lamandé · Portfolio BTS SIO SISR</footer>
@@ -841,14 +1041,14 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
   });
   var links=[].slice.call(menu.querySelectorAll('a'));
   links.forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
-  var ids=['home','about','certifications','parcours','projects','veille','e5','e6','contact'];
+  var ids=['home','about','certifications','parcours','realisations','veille','e5','contact'];
   var secs=ids.map(function(i){return document.getElementById(i)});
   var top=document.getElementById('toTop');
-  var home=document.getElementById('portfolio'), full=document.getElementById('veille-complete');
+  var home=document.getElementById('portfolio'), subs=['veille-complete','projet-adm21','projet-medilog'].map(function(i){return document.getElementById(i)});
   function onScroll(){
     top.classList.toggle('show',window.scrollY>600);
     var cur=0, y=window.scrollY+140;
-    if(home.hidden)cur=ids.indexOf('veille');
+    if(home.hidden){var open=subs.filter(function(m){return !m.hidden})[0];cur=ids.indexOf(open&&open.id==='veille-complete'?'veille':'realisations')}
     else secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
     links.forEach(function(a){
       if(a.classList.contains('nav-btn'))return;
@@ -866,11 +1066,9 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
     if(!el)return;
     e.preventDefault();
     var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var toFull=full===el||full.contains(el), toHome=home.contains(el);
-    var change=(toFull&&full.hidden)||(toHome&&home.hidden);
-    if(toFull){full.hidden=false;home.hidden=true}
-    if(toHome){home.hidden=false;full.hidden=true}
-    if(el===full)window.scrollTo({top:0,behavior:'instant'});
+    var all=[home].concat(subs), page=all.filter(function(m){return m===el||m.contains(el)})[0], change=false;
+    if(page){change=page.hidden;all.forEach(function(m){m.hidden=m!==page})}
+    if(subs.indexOf(el)>-1)window.scrollTo({top:0,behavior:'instant'});
     else el.scrollIntoView({behavior:change?'instant':(calm?'auto':'smooth'),block:'start'});
     onScroll();
     menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
@@ -885,13 +1083,6 @@ footer{padding-block:2.5rem;text-align:center;color:var(--muted);font-size:.9rem
     root.setAttribute('data-theme',n);
     try{localStorage.setItem('pf-theme',n)}catch(e){}
     toast(n==='dark'?'Thème sombre':'Thème clair');
-  });
-  ['e5','e6'].forEach(function(id){
-    var box=document.querySelector('#'+id+' .check'),pg=document.querySelector('#'+id+' .progress');
-    box.addEventListener('change',function(){
-      var n=box.querySelectorAll('input:checked').length;
-      pg.textContent=n===0?'Section à compléter · 0 pièce sur 4':n===4?'Dossier complet · 4 pièces sur 4':'En cours · '+n+(n>1?' pièces':' pièce')+' sur 4';
-    });
   });
 })();
 </script>
